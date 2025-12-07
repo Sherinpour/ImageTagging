@@ -1,0 +1,11 @@
+# Image Tagging Application Requirements
+# Install with: pip install -r requirements.txt
+
+# Add your dependencies here
+# Example:
+# numpy>=1.21.0
+# pillow>=8.3.0
+# opencv-python>=4.5.0
+# tensorflow>=2.7.0
+# torch>=1.10.0
+
