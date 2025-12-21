@@ -130,7 +130,7 @@ dmypy.json
 *~
 .DS_Store
 
-# Project specific
+# Project specific - ignore image files
 *.jpg
 *.jpeg
 *.png
@@ -139,13 +139,24 @@ dmypy.json
 *.tiff
 *.webp
 
-# Data files
+# Data files - ignore by default
 *.json
 *.csv
 *.xlsx
 *.xls
 *.xlsm
 *.xlsb
+
+# Raw data directory - DO NOT PUSH (explicit ignore)
+entities_dataset_v2/
+entities_dataset_v2/**
+
+# EDA outputs - ALLOW these to be pushed (exceptions to above rules)
+!eda_output/
+!eda_output/**/*.png
+!eda_output/**/*.json
+!eda_output/**/*.csv
+
 # Uncomment if you want to ignore data directory
 # data/
 # models/
