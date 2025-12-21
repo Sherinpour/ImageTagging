@@ -1,0 +1,25 @@
+{
+  "dataset_overview": {
+    "total_records": 378341,
+    "total_images": 368101,
+    "total_tag_occurrences": 1097184,
+    "unique_tags": 149604,
+    "unique_entity_types": 1153
+  },
+  "data_quality": {
+    "images_with_zero_tags": 6485,
+    "images_with_zero_tags_pct": 1.7617447385364342,
+    "avg_tags_per_image": 2.9770090274136716,
+    "median_tags_per_image": 3.0
+  },
+  "tag_distribution": {
+    "very_rare_tags": 104438,
+    "rare_tags": 135845,
+    "common_tags": 1182,
+    "long_tail_ratio": 0.9080305339429428
+  },
+  "recommendations": [
+    "High long-tail distribution detected. Consider filtering rare tags (<5 occurrences) for initial modeling.",
+    "Low average tags per image. This is a sparse multi-label problem."
+  ]
+}

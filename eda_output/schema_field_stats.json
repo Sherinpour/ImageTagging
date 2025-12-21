@@ -1,0 +1,85 @@
+{
+  "all_fields": [
+    "brand",
+    "entities",
+    "gender",
+    "group",
+    "image_url",
+    "persian_name",
+    "product",
+    "random_key",
+    "title"
+  ],
+  "field_types": {
+    "title": [
+      "str"
+    ],
+    "product": [
+      "str"
+    ],
+    "random_key": [
+      "str"
+    ],
+    "image_url": [
+      "str"
+    ],
+    "entities": [
+      "dict",
+      "list"
+    ],
+    "group": [
+      "str"
+    ],
+    "persian_name": [
+      "str"
+    ],
+    "brand": [
+      "str"
+    ],
+    "gender": [
+      "str"
+    ]
+  },
+  "field_presence": {
+    "title": {
+      "count": 378341,
+      "percentage": 100.0
+    },
+    "product": {
+      "count": 378341,
+      "percentage": 100.0
+    },
+    "random_key": {
+      "count": 378341,
+      "percentage": 100.0
+    },
+    "image_url": {
+      "count": 378341,
+      "percentage": 100.0
+    },
+    "entities": {
+      "count": 378341,
+      "percentage": 100.0
+    },
+    "group": {
+      "count": 378341,
+      "percentage": 100.0
+    },
+    "persian_name": {
+      "count": 268874,
+      "percentage": 71.06657750547785
+    },
+    "brand": {
+      "count": 312330,
+      "percentage": 82.55251215173614
+    },
+    "gender": {
+      "count": 43998,
+      "percentage": 11.629191655147077
+    }
+  },
+  "nested_structures": {
+    "entities": 378341
+  },
+  "total_records": 378341
+}

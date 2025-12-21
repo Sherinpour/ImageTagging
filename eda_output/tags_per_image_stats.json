@@ -1,0 +1,20 @@
+{
+  "total_images": 368101,
+  "images_with_zero_tags": 6485,
+  "images_with_one_tag": 52949,
+  "images_with_many_tags": 1591,
+  "images_with_very_many_tags": 29,
+  "mean_tags_per_image": 2.9770090274136716,
+  "median_tags_per_image": 3.0,
+  "std_tags_per_image": 1.7673894845641178,
+  "min_tags_per_image": 0,
+  "max_tags_per_image": 32,
+  "percentiles": {
+    "p25": 2.0,
+    "p50": 3.0,
+    "p75": 4.0,
+    "p90": 5.0,
+    "p95": 6.0,
+    "p99": 9.0
+  }
+}

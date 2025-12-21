@@ -1,0 +1,65 @@
+{
+  "title": {
+    "null_count": 0,
+    "null_percentage": 0.0,
+    "empty_string_count": 0,
+    "non_null_count": 1104435,
+    "dtype": "object"
+  },
+  "group": {
+    "null_count": 0,
+    "null_percentage": 0.0,
+    "empty_string_count": 0,
+    "non_null_count": 1104435,
+    "dtype": "object"
+  },
+  "product": {
+    "null_count": 0,
+    "null_percentage": 0.0,
+    "empty_string_count": 0,
+    "non_null_count": 1104435,
+    "dtype": "object"
+  },
+  "random_key": {
+    "null_count": 0,
+    "null_percentage": 0.0,
+    "empty_string_count": 0,
+    "non_null_count": 1104435,
+    "dtype": "object"
+  },
+  "image_url": {
+    "null_count": 0,
+    "null_percentage": 0.0,
+    "empty_string_count": 0,
+    "non_null_count": 1104435,
+    "dtype": "object"
+  },
+  "source_file": {
+    "null_count": 1104435,
+    "null_percentage": 100.0,
+    "empty_string_count": 0,
+    "non_null_count": 0,
+    "dtype": "object"
+  },
+  "entity_name": {
+    "null_count": 7251,
+    "null_percentage": 0.66,
+    "empty_string_count": 0,
+    "non_null_count": 1097184,
+    "dtype": "object"
+  },
+  "entity_value": {
+    "null_count": 8595,
+    "null_percentage": 0.78,
+    "empty_string_count": 3,
+    "non_null_count": 1095840,
+    "dtype": "object"
+  },
+  "num_entities": {
+    "null_count": 0,
+    "null_percentage": 0.0,
+    "empty_string_count": 0,
+    "non_null_count": 1104435,
+    "dtype": "int64"
+  }
+}

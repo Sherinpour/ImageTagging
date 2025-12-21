@@ -1,0 +1,17 @@
+{
+  "percentiles": {
+    "p50": 1.0,
+    "p75": 2.0,
+    "p90": 5.0,
+    "p95": 11.0,
+    "p99": 77.0
+  },
+  "very_rare_tags": 104438,
+  "rare_tags": 135845,
+  "common_tags": 1182,
+  "very_common_tags": 131,
+  "total_unique_tags": 149604,
+  "top_10_pct_coverage": 11,
+  "top_50_pct_coverage": 427,
+  "long_tail_ratio": 0.9080305339429428
+}

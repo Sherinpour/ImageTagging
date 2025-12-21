@@ -1,0 +1,21 @@
+{
+  "unique_schemas": 4,
+  "most_common_schema": [
+    "brand",
+    "entities",
+    "group",
+    "image_url",
+    "persian_name",
+    "product",
+    "random_key",
+    "title"
+  ],
+  "schema_frequency": {
+    "['brand', 'entities', 'group', 'image_url', 'persian_name', 'product', 'random_key', 'title']": 268332,
+    "['entities', 'group', 'image_url', 'product', 'random_key', 'title']": 66011,
+    "['brand', 'entities', 'gender', 'group', 'image_url', 'product', 'random_key', 'title']": 43456,
+    "['brand', 'entities', 'gender', 'group', 'image_url', 'persian_name', 'product', 'random_key', 'title']": 542
+  },
+  "avg_missing_fields": 1.3475171868763893,
+  "max_missing_fields": 3
+}
