@@ -14,18 +14,18 @@
     "title": [
       "str"
     ],
-    "product": [
-      "str"
+    "entities": [
+      "dict",
+      "list"
     ],
-    "random_key": [
+    "product": [
       "str"
     ],
     "image_url": [
       "str"
     ],
-    "entities": [
-      "dict",
-      "list"
+    "random_key": [
+      "str"
     ],
     "group": [
       "str"
@@ -45,11 +45,11 @@
       "count": 378341,
       "percentage": 100.0
     },
-    "product": {
+    "entities": {
       "count": 378341,
       "percentage": 100.0
     },
-    "random_key": {
+    "product": {
       "count": 378341,
       "percentage": 100.0
     },
@@ -57,7 +57,7 @@
       "count": 378341,
       "percentage": 100.0
     },
-    "entities": {
+    "random_key": {
       "count": 378341,
       "percentage": 100.0
     },
